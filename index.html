@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Nossos 5 Meses 💖</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap');
+
+    * {margin:0; padding:0; box-sizing:border-box;}
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: url('https://i.ibb.co/BMkNTLf/c-HJpdm-F0-ZS9sci9pb-WFn-ZXMvd2-Vic2l0-ZS8y-MDI1-LTAx-L3-Jhd3-Bpe-GVsb2-Zma-WNl-NV9ta-W5pb-WFs-X3-Bo.jpg') no-repeat center center fixed;
+      background-size: cover;
+      color: #333;
+      text-align: center;
+      padding: 20px;
+      overflow-x: hidden;
+      position: relative;
+    }
+
+    .particle {
+      position: fixed;
+      width: 6px; height: 6px;
+      background: rgba(255,255,255,0.8);
+      border-radius: 50%;
+      pointer-events: none;
+      animation: floatParticle 10s linear infinite;
+    }
+    @keyframes floatParticle {
+      0% {transform: translateY(100vh) scale(1);}
+      100% {transform: translateY(-50px) scale(0);}
+    }
+
+    header h1 {font-size: 2.4rem; color: #d63384; margin-bottom: 10px; text-shadow: 2px 2px 6px #fff;}
+    .intro {max-width: 700px; margin: 0 auto 40px; font-size: 1.1rem; line-height: 1.6; text-shadow: 1px 1px 2px #fff;}
+
+    .gallery {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+      gap: 25px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    .card {
+      background: rgba(255,255,255,0.9);
+      border-radius: 20px;
+      overflow: hidden;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.15);
+      transition: transform 0.5s ease, box-shadow 0.5s ease;
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(30px);
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 10px 30px rgba(255, 50, 150, 0.5);
+    }
+    .card img {width: 100%; height: 350px; object-fit: cover;}
+    .card p {padding: 15px; font-size: 1rem; color: #333;}
+
+    footer {
+      margin-top: 40px;
+      font-size: 0.95rem;
+      color: #444;
+      text-shadow: 1px 1px 2px #fff;
+    }
+
+    .show {opacity: 1; transform: translateY(0);}
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌟 5 Meses ao seu lado 🌟</h1>
+    <p class="intro">Emily, esses 5 meses foram os mais especiais da minha vida.  
+      Cada risada, cada mensagem, cada abraço… tudo com você é único. 💕
+    </p>
+  </header>
+
+  <main>
+    <section class="gallery">
+      <div class="card" onclick="alert('Te amo 💖')">
+        <img src="https://i.ibb.co/rRJYW1HB/starwitch-emy-20250621-0007.webp" alt="Emily linda">
+        <p>Essa é uma das minhas fotos favoritas suas.  
+        Eu olho e lembro o quanto sou sortudo. ✨</p>
+      </div>
+
+      <div class="card" onclick="alert('Você é incrível! 😄')">
+        <img src="https://i.ibb.co/qY78b32W/tout.jpg" alt="Jungkook e V BTS">
+        <p>Seu amor pelo BTS sempre me faz sorrir 😄  
+        Jungkook e V representam toda a vibe que você ama!</p>
+      </div>
+
+      <div class="card" onclick="alert('Vamos assistir juntos! 🎬')">
+        <img src="https://i.ibb.co/whcT1nFw/MV5-BODk1-Nz-I3-Mj-Iy-OV5-BMl5-Ban-Bn-Xk-Ft-ZTgw-Mz-A3-Mj-My-Mj-E-V1.jpg" alt="Vidas ao Vento">
+        <p>Um dos filmes que você ama, que eu ainda vou assistir com você.  
+        Quero entender por que ele é tão especial e curtir cada momento ao seu lado. 🎬💞</p>
+      </div>
+
+      <div class="card" onclick="alert('Você ilumina meus dias 💗')">
+        <img src="https://i.ibb.co/Z1XFw0HF/retouch-2025071220083618.jpg" alt="Emily maravilhosa">
+        <p>Emily, você é a pessoa que faz meu coração ficar tranquilo.  
+        Obrigado por ser quem você é. 💗</p>
+      </div>
+
+      <div class="card" onclick="alert('Seu sorriso é meu sol 🌷')">
+        <img src="https://i.ibb.co/jvM3qfLx/tulips-emy-20250616-0003.webp" alt="Emily sorrindo">
+        <p>Seu sorriso é tudo.  
+        Não importa o que esteja rolando, você sempre traz paz e alegria pra mim. 🌷</p>
+      </div>
+
+      <div class="card" onclick="alert('Vamos viver muitos momentos juntos 💞')">
+        <img src="https://i.ibb.co/JFtkdq9b/IMG-20250502-WA0209.jpg" alt="João e Emily 1">
+        <p>A cada dia ao seu lado, aprendo que amar é cuidar, rir e crescer junto.  
+        Obrigado por ser minha parceira em tudo. 💞</p>
+      </div>
+
+      <div class="card" onclick="alert('Cada momento com você é mágico 🌅')">
+        <img src="https://i.ibb.co/0pfR9Rqs/IMG-20250527-WA0036.jpg" alt="João e Emily 2">
+        <p>Que venham muitos outros meses, anos e momentos.  
+        Quero continuar escrevendo essa história com você. 🌅</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>De João Gabriel para Emily 💖 – 27/09/2025</p>
+  </footer>
+
+  <script>
+    // Chuva de corações com limite de vida
+    function createHeart() {
+      const heart = document.createElement("div");
+      heart.textContent = "💖";
+      const size = 16 + Math.random() * 24;
+      heart.style.fontSize = size + "px";
+      heart.style.left = Math.random() * 100 + "vw";
+      heart.style.color = "#ff4081";
+      heart.style.position = "fixed";
+      heart.style.zIndex = 9999;
+      heart.style.pointerEvents = "none";
+      const speed = 2 + Math.random() * 3;
+      document.body.appendChild(heart);
+
+      let topPos = window.innerHeight;
+      const floatInterval = setInterval(() => {
+        topPos -= speed;
+        heart.style.top = topPos + "px";
+        heart.style.transform = `rotate(${Math.random()*30-15}deg)`;
+        heart.style.opacity = Math.random() * 0.8 + 0.2;
+      }, 20);
+
+      // Limite de vida: 5 segundos
+      setTimeout(() => {
+        heart.remove();
+        clearInterval(floatInterval);
+      }, 5000);
+    }
+    setInterval(createHeart, 250);
+
+    // Partículas no fundo
+    function createParticle() {
+      const p = document.createElement("div");
+      p.classList.add("particle");
+      p.style.left = Math.random() * 100 + "vw";
+      p.style.width = p.style.height = (2 + Math.random() * 4) + "px";
+      document.body.appendChild(p);
+      setTimeout(() => p.remove(), 10000);
+    }
+    setInterval(createParticle, 400);
+
+    // Fade-in cards
+    const cards = document.querySelectorAll('.card');
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) entry.target.classList.add('show');
+      });
+    }, {threshold:0.2});
+    cards.forEach(card => observer.observe(card));
+
+    // Mensagem inicial
+    window.addEventListener("load", () => {
+      setTimeout(() => {
+        alert("Emily 💖, obrigado por fazer meus dias mais felizes! Feliz 5 meses!");
+      }, 800);
+    });
+  </script>
+
+</body>
+</html>
